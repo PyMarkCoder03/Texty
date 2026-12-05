@@ -42,4 +42,4 @@ Texty offre un set completo di strumenti organizzati in un'interfaccia pulita:
 
 Ecco un esempio di come appare un file di testo aperto con Texty:
 
-![Screenshot](https://github.com/PyMarkCoder03/Texty/blob/main/images/screenshot.png)
+![Screenshot](images/screenshot.png)
