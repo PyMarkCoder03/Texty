@@ -353,9 +353,7 @@ class Texty:
             filetypes = [
                 ("Testo semplice", "*.txt"),
                 ("Markdown", "*.md"),
-                ("HTML", "*.html *.htm"),
-                ("CSS", "*.css"),
-                ("Script JavaScript", "*.js"),
+                ("CSV", "*.csv"),
                 ("Script Python", "*.py *.pyw"),
                 ("Tutti i file", "*.*")
             ]
@@ -438,10 +436,8 @@ class Texty:
             filetypes = [
                 ("Testo semplice", "*.txt"),
                 ("Markdown", "*.md"),
-                ("HTML", "*.html"),
-                ("CSS", "*.css"),
-                ("Script JavaScript", "*.js"),
-                ("Script Python", "*.py"),
+                ("CSV", "*.csv"),
+                ("Script Python", "*.py *.pyw"),
                 ("Tutti i file", "*.*")
             ]
         )
